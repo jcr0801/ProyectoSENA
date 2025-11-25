@@ -1,0 +1,62 @@
+/* Estilos Globales para el cuerpo de la aplicación */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+/* Encabezado y navegación */
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #333; /* Fondo oscuro */
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-title {
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 400;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-button {
+    background-color: #555;
+    color: white;
+    border: 1px solid #777;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    font-weight: bold;
+}
+
+.nav-button:hover {
+    background-color: #007bff; /* Azul */
+    border-color: #007bff;
+}
+
+/* Estado activo del botón */
+.nav-button.active {
+    background-color: #007bff; /* Azul */
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Contenido principal para el componente actual */
+.app-main-content {
+    padding: 20px;
+}
+
+/* Asegurar que el LoginComponent ocupe toda la pantalla si es necesario */
+app-login, app-recibir-automovil {
+    display: block;
+}

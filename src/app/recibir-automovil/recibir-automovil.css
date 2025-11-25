@@ -1,0 +1,144 @@
+.container {
+  /* Establece un ancho máximo y padding para centrarlo si es necesario */
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Encabezado --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.title-section {
+  flex-grow: 1;
+}
+
+.title-section h2 {
+  display: inline-block;
+  margin-left: 10px;
+  font-weight: normal;
+}
+
+.title-section hr {
+  border: 1px solid black;
+  margin-top: 5px;
+  width: 100%;
+}
+
+.icon {
+  font-size: 24px;
+}
+
+.logo-section {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  /* El ancho puede ajustarse al mockup */
+  width: 150px; 
+}
+
+.logo-text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* --- Cuerpo del Contenido --- */
+.content-body {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+  align-items: flex-start;
+}
+
+/* Campos de Entrada (Izquierda) */
+.input-fields {
+  flex: 1; /* Ocupa la mitad izquierda */
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  width: 80px; /* Ancho fijo para las etiquetas */
+  text-align: left;
+  font-weight: bold;
+}
+
+.input-field {
+  flex-grow: 1;
+  background-color: #D3D3D3; /* Gris claro para simular el campo */
+  border: none;
+  height: 30px;
+  border-radius: 5px;
+  padding: 0 10px;
+}
+
+/* Sección de Observaciones (Derecha) */
+.observations-section {
+  flex: 1; /* Ocupa la mitad derecha */
+  text-align: center;
+}
+
+.observations-label {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.observations-label .subtitle {
+  font-weight: normal;
+  font-size: 0.9em;
+}
+
+.observations-box {
+  width: 100%;
+  height: 180px; /* Alto según el mockup */
+  background-color: #D3D3D3; /* Gris claro */
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  resize: none; /* Evita que el usuario cambie el tamaño */
+}
+
+/* --- Línea Separadora y Botones --- */
+.separator-line {
+    border: none;
+    height: 1px;
+    background-color: black;
+    margin: 30px 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-start; /* Botones a la izquierda */
+  gap: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-button {
+  background-color: #4CAF50; /* Verde */
+  color: white;
+}
+
+.cancel-button {
+  background-color: #F44336; /* Rojo */
+  color: white;
+}

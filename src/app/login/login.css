@@ -1,0 +1,114 @@
+/* Contenedor principal de la página de login */
+.login-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box; /* Asegura que padding y border se incluyan en el ancho/alto */
+}
+
+/* Barra lateral izquierda gris */
+.sidebar {
+  width: 150px; /* Ancho según el mockup */
+  background-color: #A9A9A9; /* Gris */
+}
+
+/* Contenido principal del login */
+.login-content {
+  flex-grow: 1; /* Ocupa el espacio restante */
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  background-color: white;
+}
+
+/* Sección del logo y nombre del servicio (Izquierda del mockup) */
+.logo-section {
+  text-align: left;
+  margin-bottom: 50px; /* Espacio debajo del logo/nombre */
+}
+
+.main-logo {
+  font-size: 60px; /* Tamaño del texto SACV */
+  margin: 0;
+  font-weight: bold;
+}
+
+.service-name {
+  font-size: 28px; /* Tamaño del texto "Servicio Mecanico" */
+  margin: 0;
+  color: #333;
+}
+
+/* Icono de engranajes */
+.gears-icon {
+  margin-top: 20px;
+  font-size: 0; /* Para eliminar espacio extra entre spans */
+}
+
+.gear-large {
+  font-size: 70px; /* Tamaño del engranaje grande */
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.gear-small {
+  font-size: 40px; /* Tamaño del engranaje pequeño */
+  margin-left: -15px; /* Superponer ligeramente */
+  vertical-align: middle;
+  display: inline-block;
+}
+
+/* Sección del formulario de login (Derecha del mockup) */
+.login-form-section {
+  position: absolute; /* Posicionamiento absoluto para colocarlo a la derecha */
+  right: 150px; /* Distancia del borde derecho */
+  top: 50%; /* Centrar verticalmente */
+  transform: translateY(-50%); /* Ajuste para centrado vertical perfecto */
+  text-align: left;
+  width: 300px; /* Ancho fijo para el formulario */
+}
+
+.login-form-section h3 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: normal;
+  text-align: right; /* Alineado a la derecha como en el mockup */
+  padding-right: 5px; /* Pequeño ajuste visual */
+}
+
+.input-group {
+  display: flex; /* Para alinear etiqueta y campo */
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  width: 80px; /* Ancho fijo para las etiquetas */
+  text-align: left;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.input-field {
+  flex-grow: 1; /* Ocupa el espacio restante */
+  background-color: #D3D3D3; /* Gris */
+  border: none;
+  height: 35px;
+  border-radius: 5px;
+  padding: 0 10px;
+}
+
+.login-button {
+  background-color: #007bff; /* Azul */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  display: block; /* Para que ocupe todo el ancho si es necesario */
+  width: calc(100% - 90px); /* Ancho del botón alineado con los campos, ajusta si es necesario */
+  margin-left: auto; /* Alinea a la derecha */
+}
